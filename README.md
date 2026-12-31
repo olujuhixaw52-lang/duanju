@@ -18,6 +18,10 @@ https://<你的用户名>.github.io/duanju/
 改 index.html 顶部 dramaList 的 videoUrl。三条硬要求：支持 Range(206)、公开直链、跨域放行。
 视频放在本仓库 videos/ 时用相对路径即可（单文件上限 100 MB）。
 
+## 制片台发布
+
+本仓库可接收 `-3D/studio` 的成片发布：成片与字幕会写入 `videos/`、`subtitles/` 和 `posters/`，并同步更新 `dramaList`、`local-library.json` 与校验清单。启动制片台时挂载本仓库并设置 `STUDIO_PUBLISH_DIR=/publish`，完成分集渲染后可在制片台逐集发布或一键发布全部已完成分集。
+
 ## 目录
 
 | 文件 | 作用 |

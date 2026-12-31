@@ -10,6 +10,7 @@ const SHELL_FILES = [
   "./icons/icon-180.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
+  "./favicon.ico",
   // ── v2：播放器、片库、两份清单、片库图标、已发布集数的封面 ──
   "./player-v2.html",
   "./library-v2.html",

@@ -1,4 +1,8 @@
 {
+  ".gitignore": {
+    "bytes": 39,
+    "sha256": "b43c31b8d478f9f241bfe37fb44647d2f1af8209bb231653ba84222ca334325b"
+  },
   ".nojekyll": {
     "bytes": 0,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -12,24 +16,16 @@
     "sha256": "1aeee23212fe10a95e829703fd0fe32223ee74cd6bae7c3af22a96f367fe483c"
   },
   "README.md": {
-    "bytes": 1187,
-    "sha256": "62c2e3367bb9ca69c6709ca7306358a0c8295b0a08a5cf40b5caac3ae76ff67e"
+    "bytes": 1557,
+    "sha256": "321f7d1991cf4e10233e37a838571fd7939d82fb5b81201b1465fe404f941eff"
   },
-  "icons-lib/lib-180.png": {
-    "bytes": 26088,
-    "sha256": "7459944454d55627e8672135493d25e9ab130ba1f4f441fead7589ac3eb303d5"
+  "checksums.json": {
+    "bytes": 3874,
+    "sha256": "db3661df267374a67147b31d1789e87460de87f265b6e14a3557cccbdba30842"
   },
-  "icons-lib/lib-192.png": {
-    "bytes": 29603,
-    "sha256": "31245a7ec146eb21e0ef7dfc2b5d91999d5d2202e5697f0ab2c2496e9e81ac38"
-  },
-  "icons-lib/lib-512-maskable.png": {
-    "bytes": 117118,
-    "sha256": "d2cd7d3605c423811e50d3b073b8f6e29901b2c11d60cd66d08b7f7e6242b40c"
-  },
-  "icons-lib/lib-512.png": {
-    "bytes": 191030,
-    "sha256": "c92c7d51e5f23fa7c1c0d286b0a01d8da1b67cfef7f9f85fb4e2275f0262f111"
+  "favicon.ico": {
+    "bytes": 10262,
+    "sha256": "838b484001e1f569a4f06a7d10a585efb37f846fc5c9ebed3940e11151da15fe"
   },
   "icons/icon-180.png": {
     "bytes": 25680,
@@ -51,6 +47,22 @@
     "bytes": 352,
     "sha256": "33d55f7bf357ee30dbde1afd1292e179fae67711a42710b826c5feab0db3e9c4"
   },
+  "icons-lib/lib-180.png": {
+    "bytes": 26088,
+    "sha256": "7459944454d55627e8672135493d25e9ab130ba1f4f441fead7589ac3eb303d5"
+  },
+  "icons-lib/lib-192.png": {
+    "bytes": 29603,
+    "sha256": "31245a7ec146eb21e0ef7dfc2b5d91999d5d2202e5697f0ab2c2496e9e81ac38"
+  },
+  "icons-lib/lib-512-maskable.png": {
+    "bytes": 117118,
+    "sha256": "d2cd7d3605c423811e50d3b073b8f6e29901b2c11d60cd66d08b7f7e6242b40c"
+  },
+  "icons-lib/lib-512.png": {
+    "bytes": 191030,
+    "sha256": "c92c7d51e5f23fa7c1c0d286b0a01d8da1b67cfef7f9f85fb4e2275f0262f111"
+  },
   "index.html": {
     "bytes": 19316,
     "sha256": "ad2ff374faad5c8898ab1cf9478d2cd9fdcd7cae7d747cdee4471634f2dc6a57"
@@ -60,8 +72,8 @@
     "sha256": "d3a9c6c840fff07854a838e37038aa4f48f3375bc2beecd997a0462420ccb095"
   },
   "library-v2.html": {
-    "bytes": 26042,
-    "sha256": "81101b95acee8fc45f5e873f75daaec4f1cc56f4cf62eff92f7bb66280ce8327"
+    "bytes": 26160,
+    "sha256": "acd070c5356eae1189c6550122822986e1b34200a148618042ccad7676b3cfae"
   },
   "local-library.json": {
     "bytes": 925,
@@ -72,8 +84,8 @@
     "sha256": "bc09096f122e35fedd9d6b7abe8cabe11cdc0880e3d4d91ef232306e150020c2"
   },
   "player-v2.html": {
-    "bytes": 21011,
-    "sha256": "e583da523349131b562c8da57281c1ea049582dc625c4c95da4f8de9ad7f180a"
+    "bytes": 21436,
+    "sha256": "8bd90d24b5f46c3d06e39ef88f1b27cfff20146e62da66a27e13e0c97ee5042d"
   },
   "posters/e01.jpg": {
     "bytes": 29240,
@@ -88,8 +100,8 @@
     "sha256": "9df627f809aa0f564d445aa201871493bd2ee0f7031c8bfbd5fe159f2fe73ee7"
   },
   "sw.js": {
-    "bytes": 2839,
-    "sha256": "fca35d5f3ff9dd8f912a233962b1e900b7a97896495f030138b620f9fc4e3d34"
+    "bytes": 2858,
+    "sha256": "f122133ca4aedcc44aad113f6a4d535ab45243a7628ed6be810e1bf51a462ff4"
   },
   "v2-manifest.json": {
     "bytes": 881,
@@ -104,7 +116,7 @@
     "sha256": "2db632621aeea19e84f0412eb6d7101edb7b1f73dc4176043320c0ba5e125568"
   },
   "videos/LICENSES.md": {
-    "bytes": 759,
-    "sha256": "d410e1c74c703529917d91064ab645923c532a941343978f26117b139b099261"
+    "bytes": 852,
+    "sha256": "562c39d36ace6424f0835f476d28fe2cb6dedbca1405f88dadf874a2b971fbc6"
   }
 }

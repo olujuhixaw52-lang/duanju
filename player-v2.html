@@ -6,6 +6,8 @@
 <title>剧场 · 创世录</title>
 <meta name="theme-color" content="#0B0B0C">
 <link rel="manifest" href="v2-manifest.json">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -259,6 +261,16 @@ function show(i, autoplay = true) {
   $("#epTitle").textContent = it.title.replace(/^第\d+集[：:]?\s*/, "");
   $("#epNo").textContent = (idx + 1) + "/" + list.length;
   $("#epTitle").setAttribute("title", it.title + (it.desc ? " · " + it.desc : ""));
+  v.querySelectorAll("track").forEach((track) => track.remove());
+  if (it.subtitle) {
+    const track = document.createElement("track");
+    track.kind = "captions";
+    track.label = "中文字幕";
+    track.srclang = "zh";
+    track.src = it.subtitle;
+    track.default = true;
+    v.append(track);
+  }
   v.src = it.src;
   v.poster = it.poster ? it.poster : "";
   $("#seek").value = 0;

@@ -21,7 +21,7 @@
   },
   "checksums.json": {
     "bytes": 3874,
-    "sha256": "db3661df267374a67147b31d1789e87460de87f265b6e14a3557cccbdba30842"
+    "sha256": "535132dcac9f8aa0dfe3ad2db60d0bcf77fe1a97fd762bc12bf7cf2f7c8fe70b"
   },
   "favicon.ico": {
     "bytes": 10262,
@@ -64,8 +64,8 @@
     "sha256": "c92c7d51e5f23fa7c1c0d286b0a01d8da1b67cfef7f9f85fb4e2275f0262f111"
   },
   "index.html": {
-    "bytes": 19316,
-    "sha256": "ad2ff374faad5c8898ab1cf9478d2cd9fdcd7cae7d747cdee4471634f2dc6a57"
+    "bytes": 19279,
+    "sha256": "995a721dbe1a3d72ad1d18bbe9bcaffc3e5c0fdc1b798702cdd1a032213d3845"
   },
   "library-v2-manifest.json": {
     "bytes": 900,
